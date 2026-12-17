@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#020024">
+  <meta name="description" content="The personal portfolio of Ray Marick Ramirez — Electrical Technology student, multimedia enthusiast, and technology explorer.">
+  <title>Ray Marick Ramirez | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Ray Marick Ramirez home"><span class="monogram">RMR</span><span class="brand-copy"><strong>RAY MARICK <i>RAMIREZ</i></strong><small>PORTFOLIO</small></span></a>
+    <nav aria-label="Main navigation"><a class="nav-link active" href="#home">Home</a><a class="nav-link" href="#folders">Folders</a><a class="nav-link" href="#about">About</a><a class="nav-link" href="#contact">Contact</a></nav>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Hi there! <span>👋</span></p>
+        <h1>I'm <em>Ray Marick</em><br>Ramirez</h1>
+        <p class="role">3rd Year BIT – Electrical Technology Student</p>
+        <p class="intro">Combining electrical technology,<br class="desktop-only"> digital creativity, and practical innovation.</p>
+        <div class="actions"><a class="btn btn-pink" href="#folders"><span aria-hidden="true">▱</span> Explore My Portfolio</a><a class="btn btn-outline" href="https://www.facebook.com/share/1BJsBXzfx3/" target="_blank" rel="noopener noreferrer"><span class="messenger">●</span> Message Me on Facebook</a></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of Ray at his multimedia workstation"><div class="art-glow"></div><img src="assets/ray-workstation-character.png" alt="Cartoon illustration of Ray seated at a dual-monitor RGB production workstation"></div>
+    </section>
+
+    <section class="folders-section" id="folders">
+      <div class="section-heading"><h2>Explore My Folders</h2><span></span></div>
+      <div class="folder-grid">
+        <button class="folder-card" data-folder="personal"><span class="folder-icon">▱</span><strong>Personal<br>Background</strong><small>Who I am, my background, and education.</small><b aria-hidden="true">›</b></button>
+        <button class="folder-card" data-folder="technical"><span class="folder-icon">⚙</span><strong>Technical<br>Skills</strong><small>Electrical, multimedia, IT, and technical interests.</small><b aria-hidden="true">›</b></button>
+        <button class="folder-card" data-folder="equipment"><span class="folder-icon">▣</span><strong>PC &amp;<br>Equipment</strong><small>My PC setup, production equipment and tools.</small><b aria-hidden="true">›</b></button>
+        <button class="folder-card" data-folder="interests"><span class="folder-icon">♧</span><strong>Interests</strong><small>The things I enjoy learning and exploring.</small><b aria-hidden="true">›</b></button>
+        <button class="folder-card" data-folder="profile"><span class="folder-icon">▱</span><strong>Professional<br>Profile</strong><small>My strengths, values, and career direction.</small><b aria-hidden="true">›</b></button>
+      </div>
+    </section>
+
+    <section class="about-strip" id="about"><div><p class="kicker">A LITTLE ABOUT ME</p><h2>Curious by nature.<br><em>Driven to create.</em></h2></div><p>I enjoy exploring how technology works, building practical solutions, and creating visual experiences. My interests bring together electrical technology, computer systems, multimedia production, and creative design.</p><button class="text-button" data-folder="profile">More about me <span>↗</span></button></section>
+
+    <section class="contact" id="contact"><div><p class="kicker">LET'S CONNECT</p><h2>Have a project or idea?</h2><p>Feel free to reach out through my Facebook profile.</p></div><a class="btn btn-pink" href="https://www.facebook.com/share/1BJsBXzfx3/" target="_blank" rel="noopener noreferrer">Message Me on Facebook ↗</a></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="monogram">RMR</span></a><span>© <span id="year"></span> Ray Marick Ramirez. Personal Portfolio.</span><a href="#home">Back to top ↑</a></footer>
+
+  <div class="modal" id="folder-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel"><button class="modal-close" aria-label="Close folder">×</button><p class="kicker">PORTFOLIO FOLDER</p><h2 id="modal-title">Folder title</h2><div id="modal-content"></div></div>
+  </div>
+  <script src="script.js"></script>
+</body></html>
